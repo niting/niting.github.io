@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+	<title>Posts</title>
+	<subtitle>Technical writing by Nitin Gangahar.</subtitle>
+	<link rel="self" type="application/atom+xml" href="https://niting.github.io/posts/feed.xml"/>
+  <link rel="alternate" type="text/html" href="https://niting.github.io/posts/"/>
+  
+	<updated>2026-12-23T00:00:00+00:00</updated>
+	
+	<id>https://niting.github.io/posts/feed.xml</id>
+	<entry xml:lang="en">
+		<title>Hello World</title>
+		<published>2026-12-23T00:00:00+00:00</published>
+		<updated>2026-12-23T00:00:00+00:00</updated>
+		<link rel="alternate" type="text/html" href="https://niting.github.io/posts/hello-world/"/>
+		<id>https://niting.github.io/posts/hello-world/</id>
+    
+		<content type="html" xml:base="https://niting.github.io/posts/hello-world/">&lt;p&gt;First post on the new minimalist Zola blog powered by &lt;a rel=&quot;nofollow noreferrer external&quot; href=&quot;https://github.com/isunjn/serene&quot;&gt;Serene&lt;/a&gt;.&lt;/p&gt;
+&lt;pre class=&quot;giallo z-l-code z-d-code&quot; &gt;&lt;code data-lang=&quot;rust&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span class=&quot;z-l-8 z-d-10&quot;&gt;fn&lt;/span&gt;&lt;span class=&quot;z-l-6 z-d-7&quot;&gt; main&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span&gt;)&lt;/span&gt;&lt;span&gt; {&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span class=&quot;z-l-6 z-d-7&quot;&gt;    println!&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span class=&quot;z-l-2 z-d-6&quot;&gt;&amp;quot;&lt;/span&gt;&lt;span class=&quot;z-l-2 z-d-6&quot;&gt;Hello, world!&lt;/span&gt;&lt;span class=&quot;z-l-2 z-d-6&quot;&gt;&amp;quot;&lt;/span&gt;&lt;span&gt;)&lt;/span&gt;&lt;span&gt;;&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;</content>
+	</entry>
+</feed>
